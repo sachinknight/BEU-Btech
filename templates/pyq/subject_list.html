@@ -1,0 +1,12 @@
+<h1>
+    {{ branch.name }}
+    Semester {{ semester.number }}
+</h1>
+
+{% for subject in subjects %}
+
+<a href="/pyq/{{ branch.name }}/{{ semester.number }}/{{ subject.id }}/">
+    {{ subject.name }}
+</a>
+
+{% endfor %}
