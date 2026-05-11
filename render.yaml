@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: beu-btech
+    env: python
+    buildCommand: "./build.sh"
+    startCommand: "gunicorn academic_platform.wsgi:application"
